@@ -1,0 +1,4 @@
+{
+  "/icon.png/route": "app/icon.png/route.js",
+  "/messages/page": "app/messages/page.js"
+}
